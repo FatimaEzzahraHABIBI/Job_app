@@ -1,0 +1,31 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Développeur Frontend",
+      "description": "Développer l'interface utilisateur avec Vue.js et Tailwind CSS.",
+      "salary": 5000,
+      "experience": 2,
+      "createdAt": "2025-11-10",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Data Analyst",
+      "description": "Analyser les données et créer des dashboards avec Power BI.",
+      "salary": 4500,
+      "experience": 1,
+      "createdAt": "2025-11-08",
+      "completed": false
+    },
+    {
+      "id": 3,
+      "title": "Chef de projet IT",
+      "description": "Coordonner les équipes techniques et suivre les projets IT.",
+      "salary": 7000,
+      "experience": 5,
+      "createdAt": "2025-11-05",
+      "completed": true
+    }
+  ]
+}
